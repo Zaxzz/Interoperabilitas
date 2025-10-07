@@ -1,0 +1,7 @@
+RewriteEngine On
+
+# Arahkan /products ke index.php (tanpa ID)
+RewriteRule ^products/?$ index.php [NC,L]
+
+# Arahkan /products/1 ke index.php?product_id=1
+RewriteRule ^products/([0-9]+)/?$ index.php?product_id=$1 [NC,L]
